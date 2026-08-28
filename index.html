@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0", content="A demonstration of semantic HTML tags and proper page structure ">
+
+        <title>CSS Challenge - Before Refactoring</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+
+    <!-- STUDENT NOTE: Your job is to refactor this HTML!
+        - Remove all inline styles
+        - Use semantic tags instead of divs
+        - Create an external CSS file
+        - Fix the head section
+    -->
+
+        <header>
+            <h1>CSS Challenge</h1>
+            <p>Learn web design with modern CSS and HTML</p>
+        </header>
+
+        <main>
+            <article class="art-pg">
+                <nav>
+                    <!-- Putting a <ul> tag her creates an issue where the links will stack on top of each other rather than being next to each other-->
+                    <a href="index.html" class="pagelinks">Home</a>
+                    <a href="about.html" class="pagelinks">About</a>
+                    <a href="contact.html" class="pagelinkcntct">Contact</a>
+                </nav>
+            </article>
+
+            <article class="art-chlng">
+                <section>
+                    <h2 id="chal-h2">Welcome to the Challenge</h2>
+                    <p>This page is intentionally poorly formatted. Your job is to:</p>
+                    <p id="chal-p">
+                        1. Remove all inline styles<br>
+                        2. Use semantic HTML tags (header, nav, main, section, footer)<br>
+                        3. Create an external CSS file<br>
+                        4. Fix the head section with proper meta tags
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Web Design Topics</h2>
+                    <p>Here's a table with learning resources:</p>
+                    <table>
+                        <tr class="rowtop">
+                            <th>Topic</th>
+                            <th>Resource</th>
+                            <th>Level</th>
+                        </tr>
+                        <tr class="row1">
+                            <td>HTML Basics</td>
+                            <td>MDN Docs</td>
+                            <td>Beginner</td>
+                        </tr>
+                        <tr class="row2">
+                            <td>CSS Layout</td>
+                            <td>CSS-Tricks</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr class="row1">
+                            <td>Responsive Design</td>
+                            <td>Web.dev</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr class="row2">
+                            <td>Web Performance</td>
+                            <td>Google Docs</td>
+                            <td>Advanced</td>
+                        </tr>
+                    </table>
+                </section>
+            </article>
+
+            <!-- Making this a <nav> tag will make the list go to the middle of the screen. -->
+            <article class="art-links">
+                <h3>Related Links</h3>
+                <ul>
+                    <li><a href="#" class="rellinks">CSS Tricks</a></li>
+                    <li><a href="#" class="rellinks">MDN Web Docs</a></li>
+                    <li><a href="#" class="rellinks">Web.dev</a></li>
+                </ul>
+            </article>
+
+            <footer>
+                <p>&copy; 2024 CSS Challenge. All rights reserved.</p>
+            </footer>
+        </main>
+    </body>
+</html>
